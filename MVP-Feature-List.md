@@ -1,9 +1,4 @@
-## 1. New account creation
-- login, and guest/demo login
-
-</br>
-
-## 2. Series
+## Series
 __Series__ is a collection of clothes and accessories.
 
 <u>Administrators</u> can:
@@ -17,7 +12,7 @@ __Series__ is a collection of clothes and accessories.
 
 </br>
 
-## 3. Items
+## Items
 __Item__ is a collection of all sizes and 
 
 <u>Users</u> can:
@@ -48,7 +43,7 @@ __Item__ is a collection of all sizes and
 
 </br>
 
-## 4. Batches
+## Batches
 __Batchs__ are used to make any changes to the item counts in the inventory.
 
 <u>Users</u> can:
