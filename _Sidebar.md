@@ -1,8 +1,10 @@
-# [Home]
-# [Information Architecture (IA)]
-# [MVP Feature List]
-# [User Flows]
-# [Credit]
+### [Home]
+--- 
+### [MVP Feature List]
+### [User Flows]
+### [Information Architecture (IA)]
+--- 
+### [Credit]
 
 
 [Home]: ./Home
