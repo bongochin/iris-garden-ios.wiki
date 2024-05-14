@@ -6,12 +6,12 @@
 - User can navigate to other features via Menu button.
 
 ## Home
-#### Notifications & Bookmarked Toggle Window
+**Notifications & Bookmarked Toggle Window**
 - User can switch the home display between Notifications and Bookmarked items.
 - User can swipe an item to turn the alert on or off.
   > Item will remain on the tab for 1 day. User then has to reset the alert on Inventory > View item > Low supply alert.
 
-#### Edit Series Carousel
+**Edit Series Carousel**
 - User can change the display and order of inventory shortcuts from Settings > Series.
 - From the same page, user can change the thumbnail image and display name of the series.
 
@@ -23,14 +23,14 @@
 
 
 ## Items (My Inventory)
-#### Read
+**Read**
 - User can browse all items by series
   > Toggling Show item count by size switch will expand the item card display
 - User can view an item's details
   > User can toggle Batch inclusive view(which displays counts if all open batches are closed)
 - User can review batches that include selected item under the Open batches tab.
 
-#### Add/Edit
+**Add/Edit**
 - User can add a new item
 - User can edit an item's details
   > During the add or edit sequence, new dropdown options can be created
@@ -41,10 +41,10 @@
 
 
 ## Batches
-#### Read
+**Read**
 - User can select a batch to view details, edit, or proceed to the next step.
 - User can filter the batches by Date range, Category, and Status.
 
-#### Add/Edit
+**Add/Edit**
 - User can create a new batch
   > Depending on the batch type, batches will take a different path of progress. Created > ( Packing > Outgoing > Returning ) > Receiving > Complete
