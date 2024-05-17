@@ -13,7 +13,7 @@ __Series__ is a collection of clothes and accessories.
 </br>
 
 ## Items
-__Item__ is a collection of all sizes and 
+__Item__ Item refers to a collection of all sizes of a single product with the same color/pattern
 
 <u>Users</u> can:
 - View a list of all items (a.k.a the Inventory)
