@@ -2,13 +2,13 @@
 __Series__ is a collection of clothes and accessories.
 
 <u>Administrators</u> can:
-- Create new series
+- Create a new series
 - Update series' details
   - `title`
   - `series_image`
 - Archive existing series
 
-> _Series cannot be deleted if there is an item categoriezed to the series_
+> _Series cannot be deleted if there is an item categorized to the series_
 
 </br>
 
@@ -22,7 +22,6 @@ __Item__ Item refers to a collection of all sizes of a single product with the s
   - `item_type`
   - `color`
   - `color_description`
-  - `sku_number`
   - `availability`
   - `zone`
   - `shelf`
@@ -44,15 +43,15 @@ __Item__ Item refers to a collection of all sizes of a single product with the s
 </br>
 
 ## Batches
-__Batchs__ are used to make any changes to the item counts in the inventory.
+__Batch__ is used to make any changes to the item counts in the inventory.
 
 <u>Users</u> can:
-- Create new batchs:
+- Create new batches:
   - `Incoming batch` will create a workflow to stock new and/or existing items
   - `Outgoing batch` will create a workflow to remove items. Depending on the `occasion`, additional steps will be available for the returning items
   - `Checklist` will create a workflow to recount items, which can increase or decrease the inventory
 - View a list of all batches
-- Update details of open batchs:
+- Update details of open batches:
   - `batch_type`
   - `batch_status`
   - `occasion`
@@ -61,6 +60,6 @@ __Batchs__ are used to make any changes to the item counts in the inventory.
   - Item counts in a batch
 
 <u>Administrators</u> can:
-- Change the details of closed batchs
+- Change the details of closed batches
 
 > _Batches cannot be archived or deleted_
