@@ -50,11 +50,12 @@ __Batch__ is used to make any changes to the item counts in the inventory.
   - `Checklist` will create a workflow to recount items, which can increase or decrease the inventory
 - View a list of all batches
 - Update details of open batches:
-  - `batch_type`
-  - `batch_status`
-  - `note`
-  - Items in a batch
-  - Item counts in a batch
+  - `Batch type`: Incoming, or outgoing
+  - `Note`
+  - `Batch items`
+  - _\*** Only the batches with "Created" status:_
+    - Items in a batch
+    - Item counts in a batch
 
 <u>Administrators</u> can:
 - Change the details of closed batches
